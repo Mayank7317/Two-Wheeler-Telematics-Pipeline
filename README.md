@@ -1,4 +1,4 @@
-# Connected Two-Wheeler Telematics Pipeline (simulation)
+# Connected Two-Wheeler Telematics Pipeline
 
 A software-only simulation of how a connected two-wheeler sends vehicle data to a backend, built to show
 **reliable delivery**: the pipeline keeps working, and loses nothing, when the network does not.
